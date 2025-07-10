@@ -52,9 +52,9 @@ This section shows you the prerequisites you need to check for using Sendbird Ch
 | Safari | 7 or higher |
 | Opera | 12.1 or higher |
 | iOS Safari | 7 or higher |
-| Android Browswer | 4.4 (Kitkat) or higher |
+| Android Browser | 4.4 (Kitkat) or higher |
 
-### More about additional features of Sendbird the the Chat SDK
+### More about additional features of Sendbird the Chat SDK
 
 Try building your Sendbird application with these two add-ons:
 
